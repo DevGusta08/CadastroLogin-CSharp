@@ -15,7 +15,11 @@ class Program
             switch (opcao)
             {
                 case "1":
-                
+                    Console.WriteLine("\nBem-vindo ao cadastro!");
+                    Console.Write("Digite seu nome completo:");
+                    string nomeCompleto = Console.ReadLine() ?? "";
+                    Console.WriteLine("Nome registrado!");
+
                     break;
                 case "2":
 
