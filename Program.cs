@@ -19,6 +19,17 @@ class Program
                     Console.Write("Digite seu nome completo:");
                     string nomeCompleto = Console.ReadLine() ?? "";
                     Console.WriteLine("Nome registrado!");
+                    Console.Write("Digite seu e-mail: ");
+                    string email = Console.ReadLine() ?? "";
+                    bool validacaoEmail = email.Contains("@") && email.Contains(".com");
+                    while (validacaoEmail != true)
+                    {
+                        Console.WriteLine("Seu e-email está inválido.");
+                        Console.Write("Digite novamente: ");
+                        email = Console.ReadLine() ?? "";
+                        break;
+                    }
+                    Console.WriteLine("E-mail válido e registrado.");
 
                     break;
                 case "2":
